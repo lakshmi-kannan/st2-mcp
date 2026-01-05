@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "st2-mcp": {
+      "command": "/mnt/work/src/mine/st2-mcp/.venv/bin/python",
+      "args": [
+        "/mnt/work/src/mine/st2-mcp/src/server.py"
+      ],
+      "env": {
+        "ST2_CONFIG_FILE": "~/.st2-mcp/config.json"
+      }
+    }
+  }
+}
