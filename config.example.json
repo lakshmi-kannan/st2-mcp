@@ -1,0 +1,5 @@
+{
+  "api_url": "http://localhost:9101/api/v1",
+  "api_key": "your-st2-api-key-here",
+  "auth_token": null
+}
